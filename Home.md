@@ -61,12 +61,5 @@ Sí, está diseñada para Android, Web y Escritorio.
 ## Contacto y soporte
 Para cualquier duda o incidencia técnica o funcional:  
 
-- **Correo electrónico:** soporte@barapp.com  
+- **Correo electrónico:** xoellaago@gmail.com  
 - **Horario de atención:** Lunes a Viernes, 9:00 – 18:00  
-- **Formulario de contacto:** disponible en la sección “Contacto” dentro de la app (opcional)
-
----
-
-## Notas finales
-Se recomienda leer este manual antes de usar la aplicación para aprovechar todas sus funcionalidades.  
-Cualquier actualización futura de la app vendrá acompañada de un **nuevo manual actualizado** en la Wiki.
