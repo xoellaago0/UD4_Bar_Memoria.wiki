@@ -1,6 +1,6 @@
 
 ## Índice
 - [Explicación](Explicación)
-- [Funciones principales](funciones-principales)
-- [Preguntas frecuentes](preguntas-frecuentes)
-- [Contacto y soporte](contacto-soporte)
+- [Funciones principales](Funciones-principales)
+- [Preguntas frecuentes](Preguntas-frecuentes)
+- [Contacto y soporte](Contacto-soporte)
