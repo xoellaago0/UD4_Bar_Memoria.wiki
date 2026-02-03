@@ -139,7 +139,7 @@ https://USUARIO.github.io/REPOSITORIO
 
 Para cualquier problema relacionado con el despliegue, contacta con:
 
-* **Email:** [[xoellaago@gmail.com](mailto:xoellaago@gmail.com)](mailto:xoellaago@gmail.com)
+* **Email:** [xoellaago@gmail.com]
 
 ---
 
