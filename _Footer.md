@@ -1,1 +1,1 @@
- | [Siguiente](Índice)
+← [Inicio](Home) | [Siguiente](Explicación) →
