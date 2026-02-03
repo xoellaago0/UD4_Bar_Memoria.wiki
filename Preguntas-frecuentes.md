@@ -11,3 +11,5 @@ La aplicación mostrará un **SnackBar** indicando que debes seleccionar al meno
 
 **¿Puedo usar la app en diferentes plataformas?**  
 Sí, está diseñada para Android, Web y Escritorio.
+
+← [Anterior](Funciones-principales) | [Siguiente](Contacto-soporte) →
