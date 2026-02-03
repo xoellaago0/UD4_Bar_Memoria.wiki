@@ -20,3 +20,9 @@ La aplicación es compatible con **Android y Web**, y no requiere conexión a In
 
 ### 3. Uso de tooltips
 - Cada botón o campo importante sin texto muestra un **tooltip** para ayudar al usuario a entender su función.  
+
+
+
+
+
+← [Anterior](Índice) | [Siguiente](Explicación 2) →
