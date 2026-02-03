@@ -8,15 +8,7 @@
 - **Desarrollado por:** Xoel
 - **Contacto:** xoellaago@gmail.com  
 
----
 
-## Índice
-- [Introducción](#introducción)
-- [Funciones principales](#funciones-principales)
-- [Preguntas frecuentes](#preguntas-frecuentes)
-- [Contacto y soporte](#contacto-y-soporte)
-
----
 
 ## Introducción
 Bar App es una aplicación diseñada para gestionar las operaciones de un bar de manera sencilla e intuitiva.  
