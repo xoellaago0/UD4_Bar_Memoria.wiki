@@ -17,5 +17,5 @@ La aplicación es compatible con **Android y Web**, y no requiere conexión a In
 
 
 
-← [Anterior](Índice) | [Siguiente](Explicación_2) →
+← [Anterior](Índice) | [Siguiente](Explicación-2) →
 
