@@ -143,4 +143,4 @@ Para cualquier problema relacionado con el despliegue, contacta con:
 
 ---
 
-← [Anterior](Contacto-soporte) | [Siguiente](Feedback) →
+← [Anterior](Contacto-soporte) |
