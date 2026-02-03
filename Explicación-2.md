@@ -4,3 +4,7 @@
 
 ### 3. Uso de tooltips
 - Cada botón o campo importante sin texto muestra un **tooltip** para ayudar al usuario a entender su función.  
+
+
+
+← [Anterior](Explicación) | [Siguiente](Preguntas-frecuentes) →
