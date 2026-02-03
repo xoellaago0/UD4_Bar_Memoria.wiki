@@ -8,7 +8,7 @@
 ## Pedro Nicolás Muñoz Moruzzi
 ☆☆☆☆☆
 - Positivo:
-- A mejorar:
+- A mejorar: 
 - Comentario:
 
 
