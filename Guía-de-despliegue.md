@@ -4,7 +4,7 @@
 
 ## Introducción
 
-Esta guía de despliegue explica cómo instalar y publicar la aplicación **App Bar**, desarrollada con **Flutter**, en las diferentes plataformas soportadas. Está orientada a desarrolladores o usuarios con conocimientos básicos que necesiten ejecutar o desplegar la aplicación correctamente.
+Esta guía de despliegue explica cómo instalar y publicar la aplicación **App Bar**, desarrollada con **Flutter**, en las diferentes plataformas soportadas.
 
 ---
 
@@ -32,7 +32,7 @@ flutter doctor
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/USUARIO/REPOSITORIO.git
+git clone https://github.com/xoellaago0/UD4_Bar_Memoria.git
 ```
 
 Accede al directorio del proyecto:
@@ -143,4 +143,4 @@ Para cualquier problema relacionado con el despliegue, contacta con:
 
 ---
 
-← [[Inicio](https://chatgpt.com/c/Home)](Home) | [[Manual de Usuario](https://chatgpt.com/c/Manual-de-Usuario)](Manual-de-Usuario)
+← [Anterior](Contacto-soporte) |
