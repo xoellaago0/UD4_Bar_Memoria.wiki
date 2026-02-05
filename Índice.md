@@ -12,4 +12,4 @@
 
 
 
-← [Inicio](Home) | [Siguiente](Explicación) →
+← [Inicio](Home) | [Siguiente](Intro) →
