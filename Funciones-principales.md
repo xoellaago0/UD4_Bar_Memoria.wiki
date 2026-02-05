@@ -14,4 +14,4 @@
 
 
 
-← [Anterior](Explicación) | [Siguiente](Preguntas-frecuentes) →
+← [Anterior](Intro) | [Siguiente](Preguntas-frecuentes) →
