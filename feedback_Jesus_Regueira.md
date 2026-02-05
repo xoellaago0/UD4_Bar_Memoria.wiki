@@ -73,4 +73,4 @@ La guía de despliegue explica correctamente cómo desplegar la aplicación en l
 - Incluir posibles errores comunes y sus soluciones mejor ecxplicados.
 
 
-← [Anterior](feedback_Alex_Arias) |
+← [Anterior](feedback_Marcos_Platas) |
