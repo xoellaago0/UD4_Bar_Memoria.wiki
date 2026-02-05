@@ -1,7 +1,7 @@
 # Manual de Usuario – App Bar
 
 ---
-<img width="252" height="360" alt="image" src="https://github.com/user-attachments/assets/5955b3c1-6e44-4efc-8f33-229be5178320" />
+<img width="500" height="470" alt="image" src="https://github.com/user-attachments/assets/5f62cbb0-ddfa-4af7-af12-66e65816d2d0" />
 
 
 ## Portada
