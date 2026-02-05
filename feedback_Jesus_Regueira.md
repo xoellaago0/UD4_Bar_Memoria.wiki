@@ -1,6 +1,6 @@
 # Feedback
 
-★★★★☆
+★★★★★
 ## Introducción
 En este documento se realiza una valoración constructiva del proyecto desarrollado por **Jesús Regueira Vázquez**, analizando cada uno de los puntos solicitados en la práctica.  
 
