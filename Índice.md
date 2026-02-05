@@ -6,7 +6,7 @@
 - [Contacto y soporte](Contacto-soporte)
 - [Guía de despliegue](Guia_de_despliegue)
 - Feedback
-> - [Alex Arias](feedback_Alex_Arias)
+> - [Marcos Platas]((feedback_Marcos_Platas))
 > - [Jesús Regueira](feedback_Jesus_Regueira)
 
 
