@@ -1,7 +1,7 @@
 # Feedback
 
 ## Introducción
-En este documento se realiza una valoración constructiva del proyecto hecho por **Álex Arias Fernández**, analizando cada uno de los puntos solicitados en la práctica.  
+En este documento se realiza una valoración constructiva del proyecto hecho por **Marcos Platas Miramontes**, analizando cada uno de los puntos solicitados en la práctica.  
 
 ---
 
